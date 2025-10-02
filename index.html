@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Signup Form</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="sign_up_icon.jpg" type="image/x-icon">
+<body>
+    <header>
+        <h1>Sign Up Form</h1>
+    </header>
+    <main>
+        <form method="post">
+            <div class="field">
+                <label for="name">Full Name</label> 
+                <input type="text" placeholder="Full Name" id="name" required/>
+            </div>
+            <div class="field">
+                <label for="email">Email</label>
+                <input type="email" placeholder="Email" id="email" required/>
+            </div>
+            <div class="field">
+                <label for="passwd">Password</label>
+                <input type="password" placeholder="Password" id="passwd" minlength="8" required/>
+            </div>
+            <div class="field">
+                <label for="confirm_passwd">Confirm Password</label>
+                <input type="password" placeholder="Confirm Password" id="confirm_passwd" minlength="8" required/>
+            </div>
+            <div class="field">
+                <label for="dob">Date of Birth</label>
+                <input type="date" placeholder="dd-mm-yyyy" id="dob" required/>
+            </div>
+            <input type="radio" id="stud" name="role"/><label for="stud" class="label">Student</label>
+            <input type="radio" id="emp" name="role"/><label for="emp" class="label">Employee</label> <br />
+            <input type="checkbox" id="check" required/><label for="check" class="label">I agree to all the Terms and conditions</label> <br />
+            <button type="submit" class="btn">Signup</button>
+        </form>
+    </main>
+    <footer>
+        <span>&copy; 2025. All rights are reserved.</span>
+    </footer>
+</body>
+</html>
